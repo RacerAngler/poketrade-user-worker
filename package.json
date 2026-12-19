@@ -1,0 +1,1 @@
+{"cloudflare":{"bindings":{"MEDIA_KV":{"description":"PokéTrade Board のクラウドQR・片道受信箱・オリジナル画像を保存する、あなた自身のKV名前空間です。"}}},"devDependencies":{"wrangler":"^4.0.0"},"name":"poketrade-user-worker","private":true,"scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"type":"module","version":"1.6.0"}

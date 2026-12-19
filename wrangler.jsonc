@@ -1,0 +1,1 @@
+{"$schema":"node_modules/wrangler/config-schema.json","compatibility_date":"2026-12-12","kv_namespaces":[{"binding":"MEDIA_KV","id":"00000000000000000000000000000000"}],"main":"src/index.js","name":"poketrade-user"}
